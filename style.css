@@ -1,0 +1,89 @@
+/*
+ * 五子棋页面样式
+ *
+ * 定义棋盘、棋子以及控制面板的基础外观。为表格式棋盘提供网格布局，
+ * 并且在单元格悬停时显示淡色效果以提升交互体验。
+ */
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+h1 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.controls {
+    margin: 10px;
+    font-size: 16px;
+}
+
+#message {
+    height: 24px;
+    line-height: 24px;
+    margin-top: 8px;
+    font-size: 18px;
+    color: #333;
+    min-height: 24px;
+}
+
+/* 棋盘容器 */
+#board {
+    display: inline-block;
+    margin-top: 20px;
+    border: 2px solid #333;
+    user-select: none;
+}
+
+/* 每一行使用 flex 布局方便排布单元格 */
+.row {
+    display: flex;
+}
+
+/* 单元格 */
+.cell {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #999;
+    background-color: #e9c598; /* 浅木纹色 */
+    position: relative;
+    box-sizing: border-box;
+}
+
+/* 鼠标悬停时加深背景颜色以提示可以落子 */
+.cell:hover {
+    background-color: #dba768;
+}
+
+/* 棋子通用样式 */
+.piece {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+}
+
+/* 黑棋 */
+.black {
+    background-color: #000;
+}
+
+/* 白棋，额外增加边框以区分棋子 */
+.white {
+    background-color: #fff;
+    border: 1px solid #000;
+}
+
+select,
+button {
+    margin-left: 5px;
+    font-size: 16px;
+    padding: 4px 8px;
+}
